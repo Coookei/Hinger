@@ -9,6 +9,18 @@ description = "A Python AI project modeling game states, applying search algorit
 readme = "README.md"
 requires-python = ">=3.12"
 license = { file = "LICENSE" }
+keywords = [
+  "python",
+  "ai",
+  "state",
+  "pathfinding",
+  "pygame",
+  "minimax",
+  "alpha-beta-pruning",
+  "search-algorithms",
+  "agents",
+  "monte-carlo-tree-search",
+]
 authors = [
   { name = "Tom" },
   { name = "Luke" },
